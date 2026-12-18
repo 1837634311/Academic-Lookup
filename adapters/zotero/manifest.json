@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "学术查词",
+  "version": "0.1.0",
+  "description": "在 Zotero 中划词查询有道释义与例句，并一键收藏生词至云词本。",
+  "author": "Semibyte",
+  "icons": {
+    "48": "content/icons/icon.svg",
+    "96": "content/icons/icon.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "academic-lookup@zotero.local",
+      "update_url": "https://raw.githubusercontent.com/Semibyte/academic-lookup/main/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}

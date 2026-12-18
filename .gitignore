@@ -1,0 +1,17 @@
+# Build outputs & packaged artifacts
+dist/
+*.xpi
+
+# Dependencies
+node_modules/
+
+# Local environment & overrides
+.env
+.env.*
+*.local.*
+.agents
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,97 @@
+<vbox id="academic-lookup-prefs" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+  xmlns:html="http://www.w3.org/1999/xhtml"
+  onload="Zotero.AcademicLookup &amp;&amp; Zotero.AcademicLookup.initPreferencesPane(document)">
+  <groupbox>
+    <label>
+      <html:h2>1. 生词本服务与账号连接</html:h2>
+    </label>
+    <hbox align="center" class="al-row">
+      <label value="生词本服务：" control="mml-provider-select" />
+      <menulist id="mml-provider-select" class="al-flex-input">
+        <menupopup>
+          <menuitem label="墨墨背单词" value="maimemo" selected="true" />
+          <menuitem label="欧路词典" value="eudic" />
+        </menupopup>
+      </menulist>
+      <button id="mml-apply-token-btn" label="申请" disabled="true" tooltiptext="墨墨背单词需在手机 App 内申请 Token" />
+    </hbox>
+    <description id="mml-provider-hint" class="al-hint">
+      打开墨墨背单词 App →「我的」→「更多设置」→「实验功能」→「开放 API」复制专属 Token。
+    </description>
+    <hbox align="center" class="al-row">
+      <html:input id="mml-token-input" type="password" class="al-flex-input" placeholder="粘贴你的墨墨 API Token" />
+      <button id="mml-connect-btn" label="保存并测试连接" />
+    </hbox>
+    <description id="mml-connect-status" class="al-status"></description>
+  </groupbox>
+
+  <groupbox>
+    <label>
+      <html:h2>2. 云词本与默认收藏</html:h2>
+    </label>
+    <hbox align="center" class="al-row">
+      <label value="默认收藏词本：" control="mml-default-book-select" />
+      <menulist id="mml-default-book-select" class="al-flex-input">
+        <menupopup id="mml-default-book-popup">
+          <menuitem label="（未选择默认词本）" value="" />
+        </menupopup>
+      </menulist>
+      <button id="mml-refresh-books-btn" label="刷新词本" />
+    </hbox>
+
+    <separator class="thin" />
+
+    <label value="新建云词本" class="al-sublabel" />
+    <hbox align="center" class="al-row">
+      <html:input id="mml-new-book-title" type="text" class="al-flex-input" placeholder="词本名称" />
+      <menulist id="mml-new-book-status">
+        <menupopup>
+          <menuitem label="私有" value="UNPUBLISHED" selected="true" />
+          <menuitem label="公开" value="PUBLISHED" />
+        </menupopup>
+      </menulist>
+      <button id="mml-create-book-btn" label="创建并设为默认" />
+    </hbox>
+    <hbox id="mml-new-book-brief-row" align="center" class="al-row">
+      <html:input id="mml-new-book-brief" type="text" class="al-flex-input" placeholder="简介（可选）" />
+    </hbox>
+    <description id="mml-create-book-status" class="al-status"></description>
+  </groupbox>
+
+  <groupbox>
+    <label>
+      <html:h2>3. PDF 划词触发模式</html:h2>
+    </label>
+    <radiogroup id="mml-trigger-radiogroup" preference="extensions.academicLookup.triggerMode">
+      <radio value="auto" label="自动查词：划中英文单词或短语时自动显示卡片，划长句或中文时不打扰高亮批注" />
+      <radio value="manual" label="手动点击触发：划词后先显示「查词」按钮，点击再加载释义" />
+    </radiogroup>
+  </groupbox>
+
+  <groupbox>
+    <label>
+      <html:h2>4. 发音口音偏好</html:h2>
+    </label>
+    <radiogroup id="mml-accent-radiogroup" orient="horizontal" preference="extensions.academicLookup.accent">
+      <radio value="us" label="美音 (US)" />
+      <radio value="uk" label="英音 (UK)" />
+    </radiogroup>
+  </groupbox>
+
+  <groupbox>
+    <hbox align="center" class="al-between">
+      <label>
+        <html:h2>5. 常用专业领域</html:h2>
+      </label>
+      <label id="mml-domains-count" value="" />
+    </hbox>
+    <description class="al-hint">
+      勾选你常阅读的学科分类，弹窗将优先展示这些领域的术语释义，其余领域折叠隐藏。
+    </description>
+    <hbox align="center" class="al-row">
+      <html:input id="mml-domain-filter" type="search" class="al-flex-input" placeholder="筛选学科名称" />
+      <button id="mml-domain-clear-btn" label="清空已选" />
+    </hbox>
+    <html:div id="mml-domains-grid" class="al-domains-grid"></html:div>
+  </groupbox>
+</vbox>

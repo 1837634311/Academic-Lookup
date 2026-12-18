@@ -1,0 +1,15 @@
+{
+  "name": "academic-lookup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "lookup": "bun run scripts/lookup.ts",
+    "build:zotero": "bun run scripts/build-zotero.ts",
+    "verify:zotero": "bun run scripts/verify-zotero.ts"
+  }
+}

@@ -1,0 +1,10 @@
+pref("extensions.academicLookup.wordbookProvider", "maimemo");
+pref("extensions.academicLookup.token", "");
+pref("extensions.academicLookup.defaultWordbookId", "");
+pref("extensions.academicLookup.eudicToken", "");
+pref("extensions.academicLookup.eudicDefaultWordbookId", "");
+pref("extensions.academicLookup.triggerMode", "auto");
+pref("extensions.academicLookup.accent", "us");
+pref("extensions.academicLookup.preferredDomains", "[]");
+pref("extensions.academicLookup.cachedSnapshot", "");
+pref("extensions.academicLookup.eudicCachedSnapshot", "");

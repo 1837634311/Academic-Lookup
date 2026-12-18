@@ -1,0 +1,55 @@
+#academic-lookup-prefs {
+  max-width: 720px;
+}
+
+.al-row {
+  gap: 6px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.al-between {
+  justify-content: space-between;
+}
+
+.al-flex-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.al-hint {
+  margin-top: 2px;
+  margin-bottom: 6px;
+  opacity: 0.8;
+}
+
+.al-sublabel {
+  font-weight: 600;
+  margin-top: 4px;
+  margin-bottom: 2px;
+}
+
+.al-status {
+  min-height: 18px;
+  margin-top: 2px;
+}
+
+.al-status-ok {
+  color: var(--color-green, #15803d);
+}
+
+.al-status-err {
+  color: var(--color-red, #b91c1c);
+}
+
+.al-domains-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px 8px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 6px;
+  margin-top: 6px;
+  border: 1px solid var(--fill-quarternary, rgba(128, 128, 128, 0.22));
+  border-radius: 6px;
+}
